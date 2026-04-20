@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Фулфілмент — створення замовлення">
+  <title>Фулфілмент — Нова Пошта</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="app-shell">
+
+  <!-- ============ FULL-WIDTH TOP BAR ============ -->
+  <header class="top-bar">
+    <!-- Logo (left) -->
+    <div class="tb-logo">
+      <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 283.46 48.25" xml:space="preserve" class="np-logo-svg" style="enable-background:new 0 0 283.46 48.25;"><g><path d="M27.31,34.18v-6.74h-5.73v6.74H17.2l5.32,5.32c1.07,1.07,2.8,1.07,3.87,0l5.32-5.32H27.31z M14.33,31.31v-14.5l-5.32,5.32c-1.07,1.07-1.07,2.8,0,3.87L14.33,31.31z M21.58,13.95v6.74h5.73v-6.74h4.38l-5.32-5.32c-1.07-1.07-2.8-1.07-3.87,0l-5.32,5.32H21.58z M39.87,22.13l-5.32-5.32v14.5L39.87,26C40.94,24.93,40.94,23.2,39.87,22.13z" style="fill:#DA292B;"></path><g><path d="M65.49,21.33h-7.22v-5.05c0-1.33-0.98-2.31-2.31-2.31H53.8h-1.3h-2.89v5.34h2.89v14.87h5.78v-7.36h7.22v7.36h5.78V13.96h-5.78V21.33z" style="fill:#DA292B;"></path><path d="M84.55,13.67c-6.09,0-10.54,4.39-10.54,10.4s4.45,10.4,10.54,10.4c6.09,0,10.54-4.39,10.54-10.4S90.64,13.67,84.55,13.67z M84.55,28.83c-2.74,0-4.76-2.02-4.76-4.76s2.02-4.76,4.76-4.76c2.74,0,4.76,2.02,4.76,4.76S87.29,28.83,84.55,28.83z" style="fill:#DA292B;"></path><path d="M112.96,23.48c1.43-0.87,2.32-2.36,2.32-4.15c0-3.12-2.02-5.37-6.04-5.37H97.83v20.21h11.41c4.22,0,6.67-2.45,6.67-5.83C115.91,26.18,114.76,24.42,112.96,23.48z M103.2,18.47h4.3c1.36,0,2.14,0.66,2.14,1.79s-0.78,1.79-2.14,1.79h-4.3V18.47z M107.91,29.73h-4.71v-3.75h4.71c1.44,0,2.25,0.69,2.25,1.88C110.16,29.04,109.35,29.73,107.91,29.73z" style="fill:#DA292B;"></path><path d="M124.74,13.96l-7.97,20.21h6.15l1.28-3.72h8.12l1.28,3.72h6.27l-7.97-20.21H124.74z M125.77,25.92l2.28-6.61h0.44l2.28,6.61H125.77z" style="fill:#DA292B;"></path><path d="M167.48,13.96h-1.53h-1.93h-7.22h-3.23h-1.24h-1.3h-2.89v5.34h2.89v14.87h5.78V19.3h7.22v14.87h5.78v-17.9C169.79,14.8,168.95,13.96,167.48,13.96z" style="fill:#DA292B;"></path><path d="M183.07,13.67c-6.09,0-10.54,4.39-10.54,10.4s4.45,10.4,10.54,10.4c6.09,0,10.54-4.39,10.54-10.4S189.17,13.67,183.07,13.67z M183.07,28.83c-2.74,0-4.76-2.02-4.76-4.76s2.02-4.76,4.76-4.76c2.74,0,4.76,2.02,4.76,4.76S185.82,28.83,183.07,28.83z" style="fill:#DA292B;"></path><polygon points="218.88,28.83 213.39,28.83 213.39,13.96 207.62,13.96 207.62,28.83 202.13,28.83 202.13,13.96 196.36,13.96 196.36,34.18 199.07,34.18 202.13,34.18 218.88,34.18 222.46,34.18 224.66,34.18 224.66,13.96 218.88,13.96" style="fill:#DA292B;"></polygon><polygon points="247.03,19.3 247.03,13.96 227.4,13.96 227.4,19.3 234.33,19.3 234.33,34.18 240.1,34.18 240.1,19.3" style="fill:#DA292B;"></polygon><path d="M262.14,34.18h6.27l-7.97-20.21h-7.16l-7.97,20.21h6.15l1.28-3.72h8.12L262.14,34.18z M254.3,25.92l2.28-6.61h0.44l2.28,6.61H254.3z" style="fill:#DA292B;"></path></g><rect y="0" width="215" height="31" style="fill:none;"></rect></g></svg>
+    </div>
+
+    <!-- Search (center) -->
+    <div class="tb-search">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9CA3AF" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+      <input type="text" id="globalSearch" placeholder="Пошук у вхідних/вихідних посилках та контактах">
+    </div>
+
+    <!-- Right: chat + user -->
+    <div class="tb-right">
+      <button class="tb-chat" aria-label="Повідомлення">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+      </button>
+      <div class="tb-user">ВТАП</div>
+    </div>
+  </header>
+
+  <!-- ============ BODY (sidebar + main) ============ -->
+  <div class="app-body">
+
+    <!-- ===== SIDEBAR ===== -->
+    <aside class="sidebar">
+      <button class="sidebar-cta" id="btnOpenPanel">СТВОРИТИ ВІДПРАВЛЕННЯ</button>
+
+      <nav class="sidebar-nav">
+        <a href="#" class="nav-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+          Мої посилки
+        </a>
+        <a href="#" class="nav-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+          Реєстри
+        </a>
+        <a href="#" class="nav-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          Після оплати
+        </a>
+        <a href="#" class="nav-item active">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/><line x1="12" y1="12" x2="12" y2="16"/><line x1="10" y1="14" x2="14" y2="14"/></svg>
+          Фулфілмент
+        </a>
+        <a href="#" class="nav-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 1l4 4-4 4"/><path d="M3 11V9a4 4 0 014-4h14M7 23l-4-4 4-4"/><path d="M21 13v2a4 4 0 01-4 4H3"/></svg>
+          Взаєморозрахунки
+        </a>
+        <a href="#" class="nav-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+          Послуги
+        </a>
+        <a href="#" class="nav-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.362 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          Контакти
+        </a>
+        <a href="#" class="nav-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+          Звітність
+        </a>
+        <a href="#" class="nav-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 015.83 1c0 2-3 3-3 3"/><circle cx="12" cy="17" r=".5" fill="currentColor"/></svg>
+          Допомога
+        </a>
+        <a href="#" class="nav-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 010 2.83 2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83-2.83l.06-.06A1.65 1.65 0 004.68 15a1.65 1.65 0 00-1.51-1H3a2 2 0 010-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 012.83-2.83l.06.06A1.65 1.65 0 009 4.68a1.65 1.65 0 001-1.51V3a2 2 0 014 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 2.83l-.06.06A1.65 1.65 0 0019.4 9a1.65 1.65 0 001.51 1H21a2 2 0 010 4h-.09a1.65 1.65 0 00-1.51 1z"/></svg>
+          Налаштування
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <p>© 2006–2026 ТОВ «Нова Пошта»</p>
+        <a href="#">Умови компанії</a>
+        <p class="sidebar-footer-note">Усі права захищено. Використання матеріалів цього сайту можливе тільки з посиланням на джерело.</p>
+      </div>
+    </aside>
+
+    <!-- ===== MAIN ===== -->
+    <main class="main-content">
+      <section class="page-body">
+
+        <!-- Title row -->
+        <div class="page-title-row">
+          <h1 class="page-heading">Фулфілмент</h1>
+          <button class="btn-create-order" id="btnCreateOrder">СТВОРИТИ ЗАМОВЛЕННЯ</button>
+        </div>
+
+        <!-- Org selector -->
+        <div class="org-row">
+          <span class="org-label">Організація</span>
+          <div class="org-field">
+            <span class="org-name">ВТАП и Ко ТОВ</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9CA3AF" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+        </div>
+
+        <!-- Tabs -->
+        <div class="tabs-bar">
+          <button class="tab-btn tab-btn--active" id="tabOrders">МОЇ ЗАМОВЛЕННЯ</button>
+          <button class="tab-btn" id="tabInventory">ЗАЛИШКИ ТОВАРУ</button>
+        </div>
+
+        <!-- Orders tab content -->
+        <div id="contentOrders">
+          <!-- Empty state (shown by default, hidden when there are orders) -->
+          <div id="ordersEmptyState" class="empty-box">
+            <div class="empty-icon-wrap">
+              <!-- White filled clipboard icon on dark circle -->
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="#fff" stroke="none">
+                <path d="M16 4h2a2 2 0 012 2v14a2 2 0 01-2 2H6a2 2 0 01-2-2V6a2 2 0 012-2h2"/>
+                <rect x="8" y="2" width="8" height="4" rx="1" fill="#fff"/>
+                <path d="M16 4h2a2 2 0 012 2v14a2 2 0 01-2 2H6a2 2 0 01-2-2V6a2 2 0 012-2h2v0h8z" fill="#fff"/>
+              </svg>
+            </div>
+            <p class="empty-msg">У вас відсутні замовлення</p>
+            <button class="btn-refresh" id="btnRefreshOrders">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 11-2.12-9.36L23 10"/></svg>
+              ОНОВИТИ ТАБЛИЦЮ
+            </button>
+          </div>
+          <!-- Orders table (hidden until first order is added) -->
+          <div id="ordersTableWrap" class="tbl-wrap" style="display:none;">
+            <table class="data-tbl">
+              <thead>
+                <tr>
+                  <th>№ ЗАМОВЛЕННЯ</th>
+                  <th>ДАТА</th>
+                  <th>ТТН</th>
+                  <th>СТАТУС</th>
+                  <th>СУМА</th>
+                  <th></th>
+                </tr>
+              </thead>
+              <tbody id="ordersBody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Inventory tab content (hidden) -->
+        <div id="contentInventory" style="display:none;">
+          <div class="empty-box">
+            <div class="empty-icon-wrap">
+              <!-- White filled clipboard icon on dark circle -->
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="#fff" stroke="none">
+                <path d="M16 4h2a2 2 0 012 2v14a2 2 0 01-2 2H6a2 2 0 01-2-2V6a2 2 0 012-2h2"/>
+                <rect x="8" y="2" width="8" height="4" rx="1" fill="#fff"/>
+                <path d="M16 4h2a2 2 0 012 2v14a2 2 0 01-2 2H6a2 2 0 01-2-2V6a2 2 0 012-2h2v0h8z" fill="#fff"/>
+              </svg>
+            </div>
+            <p class="empty-msg">У вас відсутні залишки товарів</p>
+            <button class="btn-refresh" id="btnRefresh">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 11-2.12-9.36L23 10"/></svg>
+              ОНОВИТИ ТАБЛИЦЮ
+            </button>
+          </div>
+        </div>
+
+      </section>
+    </main>
+  </div><!-- /app-body -->
+
+</div><!-- /app-shell -->
+
+<!-- ===== OVERLAY ===== -->
+<div class="overlay" id="overlay"></div>
+
+<!-- ===== SIDE PANEL ===== -->
+<aside class="side-panel" id="sidePanel">
+  <div class="sp-header">
+    <h2 class="sp-title">Створення замовлення</h2>
+    <button class="sp-close" id="btnClosePanel" aria-label="Закрити">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+    </button>
+  </div>
+
+  <div class="sp-body" id="panelBody">
+
+    <p class="sp-desc">Створіть замовлення, а ми подбаємо про збір, пакування та передачу на доставку</p>
+
+    <!-- Організація -->
+    <div class="sp-field">
+      <label class="sp-label">Організація</label>
+      <div class="sp-dotted">ВТАП и Ко ТОВ</div>
+    </div>
+
+    <!-- Номер замовлення -->
+    <div class="sp-field">
+      <label class="sp-label">Номер замовлення</label>
+      <input type="text" class="sp-input" id="orderNumber" placeholder="">
+    </div>
+
+    <!-- Склад відвантаження -->
+    <div class="sp-field">
+      <label class="sp-label">Склад відвантаження</label>
+      <input type="text" class="sp-input" id="warehouse" placeholder="">
+    </div>
+
+    <!-- Toggle: Documents -->
+    <div class="sp-field">
+      <div class="toggle-row">
+        <label class="toggle-sw">
+          <input type="checkbox" id="toggleDocs">
+          <span class="sw-track"></span>
+        </label>
+        <span class="toggle-lbl">Супроводжуючі документи</span>
+        <span class="tip-wrap">
+          <svg class="tip-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 015.83 1c0 2-3 3-3 3"/><circle cx="12" cy="17" r=".5" fill="currentColor"/></svg>
+          <span class="tip-pop">Завантажте супроводжуючі документи: рахунок-фактура, сертифікати, інші документи (PDF, JPG, PNG).</span>
+        </span>
+      </div>
+      <div class="upload-zone" id="uploadArea" style="display:none;">
+        <div class="dropzone" id="dropzone">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#bbb" stroke-width="1.5"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+          <p>Перетягніть або <span class="drop-lnk">оберіть файл</span></p>
+          <p class="drop-hint">PDF, JPG, PNG — макс. 10 МБ</p>
+          <input type="file" id="fileInput" accept=".pdf,.jpg,.jpeg,.png" multiple hidden>
+        </div>
+        <div id="fileList"></div>
+      </div>
+    </div>
+
+    <!-- Products -->
+    <div id="sectionProducts">
+      <div id="productRows">
+        <div class="product-row" data-row="0">
+          <div class="sp-field">
+            <label class="sp-label">Артикул</label>
+            <div class="ac-wrap">
+              <input type="text" class="sp-input article-input" placeholder="" autocomplete="off">
+              <div class="ac-drop"></div>
+            </div>
+          </div>
+          <div class="pr-bottom">
+            <div class="sp-field sp-field--half">
+              <label class="sp-label">Кількість товару</label>
+              <div class="suf-wrap">
+                <input type="number" class="sp-input qty-input" min="1" step="1" placeholder="">
+                <span class="suf-txt">шт</span>
+              </div>
+            </div>
+            <div class="sp-field sp-field--half">
+              <label class="sp-label">Ціна товару</label>
+              <div class="suf-wrap">
+                <input type="number" class="sp-input price-input" min="0" step="0.01" placeholder="">
+                <span class="suf-txt">грн</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="btn-add-row" id="btnAddArticle">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg>
+        ДОДАТИ АРТИКУЛ
+      </button>
+    </div>
+
+    <!-- Delivery -->
+    <div class="sp-field">
+      <label class="sp-label">Тип доставки</label>
+      <div class="radio-row">
+        <label class="radio-opt">
+          <input type="radio" name="delivery" value="nova_poshta" checked>
+          <span class="radio-dot"></span>
+          Нова Пошта
+        </label>
+        <label class="radio-opt">
+          <input type="radio" name="delivery" value="self_pickup">
+          <span class="radio-dot"></span>
+          Самовивіз
+        </label>
+      </div>
+    </div>
+
+    <!-- Extra info -->
+    <div class="sp-field">
+      <label class="sp-label">Додаткова інформація</label>
+      <input type="text" class="sp-input" id="extraInfo" maxlength="255" placeholder="">
+    </div>
+
+    <!-- TTN -->
+    <div class="pr-bottom" id="sectionTTN" style="margin-bottom: 12px; align-items: flex-end;">
+      
+      <!-- Ліва кнопка створення ЕН -->
+      <div class="sp-field sp-field--half" style="margin-bottom: 0;">
+        <button type="button" class="btn-create-shipment-inline" id="btnCreateShipmentInline" style="height: 32px; padding: 0;">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+          Створити відправлення
+        </button>
+      </div>
+
+      <!-- Праве поле для ЕН з автокомплітом -->
+      <div class="sp-field sp-field--half" id="fieldTTN" style="position:relative; margin-bottom: 0;">
+        <label class="sp-label sp-label--req" id="labelTTN">Номер відправлення</label>
+        <div class="ac-wrap">
+          <input type="text" class="sp-input" id="inputTTN" placeholder="Оберіть або введіть" autocomplete="off" maxlength="14" inputmode="numeric">
+          <div class="ac-drop" id="acDropTTN"></div>
+        </div>
+        <span class="sp-err" id="errorTTN" style="position:absolute; bottom:-16px;"></span>
+      </div>
+      
+    </div>
+
+  </div>
+
+  <div class="sp-footer">
+    <button class="btn-submit" id="btnSubmit">СТВОРИТИ ЗАМОВЛЕННЯ</button>
+  </div>
+</aside>
+
+<!-- ===== CONFIRM ===== -->
+<div class="dlg-overlay" id="confirmOverlay">
+  <div class="dlg-box">
+    <p class="dlg-title">Ви впевнені?</p>
+    <p class="dlg-sub">Внесені дані не збережуться.</p>
+    <div class="dlg-btns">
+      <button class="dlg-cancel" id="confirmCancel">Скасувати</button>
+      <button class="dlg-ok" id="confirmOk">Так, закрити</button>
+    </div>
+  </div>
+</div>
+
+<!-- ===== TOAST ===== -->
+<div class="toast" id="toast">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+  <span>Замовлення успішно створено</span>
+</div>
+
+<!-- ===== SHIPMENT FORM MODAL (Next.js iframe) ===== -->
+<div class="shipment-modal" id="shipmentModal">
+  <div class="shipment-modal-backdrop" id="shipmentModalBackdrop"></div>
+  
+  <button class="btn-modal-back" id="btnModalBack">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+    Повернутись до замовлення
+  </button>
+
+  <div class="shipment-modal-frame">
+    <iframe
+      id="shipmentIframe"
+      src="about:blank"
+      title="Створення відправлення"
+      frameborder="0"
+      allow="same-origin"
+    ></iframe>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
